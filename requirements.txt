@@ -1,0 +1,6 @@
+easyocr
+pytesseract
+opencv-python
+numpy
+Pillow
+kagglehub
